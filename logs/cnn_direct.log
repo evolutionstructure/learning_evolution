@@ -1,0 +1,54 @@
+[cnn_baseline] epoch=1 train_loss=-1.5505 grad_norm=34.4834 pearson=0.4143 spearman=0.4218 rmse=0.2035 mae=0.1030
+[cnn_baseline] epoch=2 train_loss=-2.2649 grad_norm=46.8447 pearson=0.5274 spearman=0.5819 rmse=0.1895 mae=0.0977
+[cnn_baseline] epoch=3 train_loss=-2.6691 grad_norm=174.5135 pearson=0.6776 spearman=0.6105 rmse=0.1832 mae=0.1008
+[cnn_baseline] epoch=4 train_loss=-3.1281 grad_norm=348.0097 pearson=0.6859 spearman=0.6161 rmse=0.1786 mae=0.1187
+[cnn_baseline] epoch=5 train_loss=-3.2289 grad_norm=867.4908 pearson=0.7529 spearman=0.5578 rmse=0.1555 mae=0.0639
+[cnn_baseline] epoch=6 train_loss=-3.9128 grad_norm=722.5070 pearson=0.7074 spearman=0.5761 rmse=0.1552 mae=0.0888
+[cnn_baseline] epoch=7 train_loss=-3.8847 grad_norm=1208.8454 pearson=0.7140 spearman=0.6375 rmse=0.1602 mae=0.1043
+[cnn_baseline] epoch=8 train_loss=-4.2211 grad_norm=1687.5699 pearson=0.7174 spearman=0.6373 rmse=0.2089 mae=0.0805
+[cnn_baseline] epoch=9 train_loss=-3.5972 grad_norm=2578.8478 pearson=0.7191 spearman=0.6459 rmse=0.1490 mae=0.0812
+[cnn_baseline] epoch=10 train_loss=-3.9336 grad_norm=2100.0311 pearson=0.5658 spearman=0.0033 rmse=0.2146 mae=0.0833
+[cnn_baseline] epoch=11 train_loss=-4.2766 grad_norm=2291.5591 pearson=0.6746 spearman=0.6620 rmse=0.1691 mae=0.0917
+[cnn_baseline] epoch=12 train_loss=-4.4082 grad_norm=1829.9822 pearson=0.7668 spearman=0.4994 rmse=0.1434 mae=0.0684
+[cnn_baseline] epoch=13 train_loss=-1.3772 grad_norm=3709.2787 pearson=0.7209 spearman=0.6234 rmse=0.1660 mae=0.0817
+[cnn_baseline] epoch=14 train_loss=-4.2130 grad_norm=1245.6396 pearson=0.7858 spearman=0.6527 rmse=0.1453 mae=0.0650
+[cnn_baseline] epoch=15 train_loss=-4.6276 grad_norm=1146.3077 pearson=0.6617 spearman=0.5942 rmse=0.1713 mae=0.0948
+[cnn_baseline] epoch=16 train_loss=-4.2403 grad_norm=1403.8175 pearson=0.4826 spearman=0.6203 rmse=0.1966 mae=0.0889
+[cnn_baseline] epoch=17 train_loss=-4.0592 grad_norm=1570.3522 pearson=0.7178 spearman=0.6421 rmse=0.1961 mae=0.0790
+[cnn_baseline] epoch=18 train_loss=-2.4928 grad_norm=2591.9013 pearson=0.6844 spearman=0.6089 rmse=0.1590 mae=0.0839
+[cnn_baseline] epoch=19 train_loss=-4.7221 grad_norm=2315.1267 pearson=0.7746 spearman=0.6607 rmse=0.1403 mae=0.0688
+[cnn_baseline] epoch=20 train_loss=-5.1535 grad_norm=1953.8861 pearson=0.7487 spearman=0.6391 rmse=0.1430 mae=0.0710
+[cnn_baseline] epoch=21 train_loss=-5.2167 grad_norm=1535.8315 pearson=0.7354 spearman=0.3768 rmse=0.1520 mae=0.0608
+[cnn_baseline] epoch=22 train_loss=-4.5244 grad_norm=2314.7782 pearson=0.6822 spearman=0.6601 rmse=0.1687 mae=0.0869
+[cnn_baseline] epoch=23 train_loss=-3.3089 grad_norm=2229.6398 pearson=0.6593 spearman=0.6546 rmse=0.1617 mae=0.0790
+[cnn_baseline] epoch=24 train_loss=-4.4600 grad_norm=2069.0935 pearson=0.7982 spearman=0.6299 rmse=0.1356 mae=0.0580
+[cnn_baseline] epoch=25 train_loss=-4.6644 grad_norm=1692.8094 pearson=0.7530 spearman=0.6684 rmse=0.1418 mae=0.0638
+[cnn_baseline] epoch=26 train_loss=-5.0184 grad_norm=1909.7675 pearson=0.7380 spearman=0.6527 rmse=0.1765 mae=0.0731
+[cnn_baseline] epoch=27 train_loss=-5.0686 grad_norm=2722.0147 pearson=0.7963 spearman=0.6991 rmse=0.1314 mae=0.0578
+[cnn_baseline] epoch=28 train_loss=-5.5805 grad_norm=2229.8339 pearson=0.7518 spearman=0.6849 rmse=0.1641 mae=0.0872
+[cnn_baseline] epoch=29 train_loss=-4.8033 grad_norm=1830.5080 pearson=0.7619 spearman=0.6850 rmse=0.1406 mae=0.0675
+[cnn_baseline] epoch=30 train_loss=-5.1932 grad_norm=1460.2544 pearson=0.7596 spearman=0.6724 rmse=0.1396 mae=0.0667
+[cnn_baseline] epoch=31 train_loss=-4.5116 grad_norm=2089.5452 pearson=0.6427 spearman=0.6565 rmse=0.2496 mae=0.1532
+[cnn_baseline] epoch=32 train_loss=-5.2394 grad_norm=1349.8360 pearson=0.7569 spearman=0.6897 rmse=0.1898 mae=0.0693
+[cnn_baseline] epoch=33 train_loss=-5.1918 grad_norm=2068.5661 pearson=0.7984 spearman=0.6946 rmse=0.1290 mae=0.0566
+[cnn_baseline] epoch=34 train_loss=-4.8498 grad_norm=2626.5614 pearson=0.7485 spearman=0.6865 rmse=0.1614 mae=0.0906
+[cnn_baseline] epoch=35 train_loss=-4.8559 grad_norm=1961.7259 pearson=0.7676 spearman=0.4776 rmse=0.1453 mae=0.0646
+[cnn_baseline] epoch=36 train_loss=-5.1418 grad_norm=2040.3911 pearson=0.8084 spearman=0.6964 rmse=0.1277 mae=0.0548
+[cnn_baseline] epoch=37 train_loss=-5.1925 grad_norm=2309.4779 pearson=0.7950 spearman=0.7040 rmse=0.1441 mae=0.0648
+[cnn_baseline] epoch=38 train_loss=-5.4934 grad_norm=1138.0601 pearson=0.7721 spearman=0.3820 rmse=0.1660 mae=0.0638
+[cnn_baseline] epoch=39 train_loss=-5.0812 grad_norm=2232.5130 pearson=0.7855 spearman=0.7282 rmse=0.1365 mae=0.0745
+[cnn_baseline] epoch=40 train_loss=-5.5823 grad_norm=1279.7295 pearson=0.7483 spearman=0.7004 rmse=0.1542 mae=0.0817
+[cnn_baseline] epoch=41 train_loss=-5.7413 grad_norm=1398.4653 pearson=0.7874 spearman=0.6852 rmse=0.1422 mae=0.0743
+[cnn_baseline] epoch=42 train_loss=-4.6537 grad_norm=2034.9667 pearson=0.7906 spearman=0.6900 rmse=0.1529 mae=0.0685
+[cnn_baseline] epoch=43 train_loss=-5.0644 grad_norm=1727.5356 pearson=0.7805 spearman=0.7169 rmse=0.1458 mae=0.0641
+[cnn_baseline] epoch=44 train_loss=-5.8729 grad_norm=1482.8918 pearson=0.7741 spearman=0.7430 rmse=0.1366 mae=0.0592
+[cnn_baseline] epoch=45 train_loss=-5.8598 grad_norm=1384.3267 pearson=0.8085 spearman=0.7370 rmse=0.1265 mae=0.0579
+[cnn_baseline] epoch=46 train_loss=-5.7196 grad_norm=1234.3464 pearson=0.7727 spearman=0.7091 rmse=0.1403 mae=0.0644
+[cnn_baseline] epoch=47 train_loss=-5.5643 grad_norm=1598.4288 pearson=0.7388 spearman=0.6982 rmse=0.2652 mae=0.1412
+[cnn_baseline] epoch=48 train_loss=-5.8034 grad_norm=1357.9953 pearson=0.7617 spearman=0.7260 rmse=0.1717 mae=0.0889
+[cnn_baseline] epoch=49 train_loss=-6.1735 grad_norm=1296.5737 pearson=0.8237 spearman=0.7597 rmse=0.1221 mae=0.0545
+[cnn_baseline] epoch=50 train_loss=-6.0168 grad_norm=1312.4424 pearson=0.7928 spearman=0.7448 rmse=0.1317 mae=0.0614
+[DONE] wrote best checkpoint to results/cnn/model.pt
+[DONE] wrote future predictions to results/cnn/future_predictions.jsonl
+[DONE] wrote future metrics to results/cnn/future_metrics.json
+Finished CNN

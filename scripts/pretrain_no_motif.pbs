@@ -1,0 +1,44 @@
+#!/bin/bash
+#PBS -N pre_nomotif
+#PBS -P CSCI1142
+#PBS -q serial
+#PBS -l select=1:ncpus=8:mem=24gb
+#PBS -l walltime=48:00:00
+#PBS -j oe
+#PBS -o /home/isibanda/Pretrained_Model/logs/pretrain_no_motif_pbs.out
+
+LOGFILE=/home/isibanda/Pretrained_Model/logs/pretrain_no_motif_direct.log
+
+mkdir -p /home/isibanda/Pretrained_Model/logs
+
+exec > >(tee -a "$LOGFILE") 2>&1
+
+echo "Starting no-motif pretraining on $(hostname)"
+date
+
+cd /home/isibanda/Pretrained_Model || exit 1
+
+export PATH="/home/isibanda/miniconda3/bin:$PATH"
+source /home/isibanda/miniconda3/etc/profile.d/conda.sh
+echo "Conda script sourced"
+
+conda activate rna_gpu
+echo "Conda env activated"
+
+export OMP_NUM_THREADS=8
+export MKL_NUM_THREADS=8
+export OPENBLAS_NUM_THREADS=8
+export NUMEXPR_NUM_THREADS=8
+export PYTHONUNBUFFERED=1
+
+which python
+python -c "import torch; print('Torch OK:', torch.__version__)"
+
+python -u train_unified.py \
+  --curriculum /home/isibanda/Pretrained_Model/configs/no_motif.json \
+  --output /home/isibanda/Pretrained_Model/checkpoints/pretrain_no_motif.pt \
+  --device cpu \
+  --seed 42
+
+echo "Finished"
+date

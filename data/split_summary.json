@@ -1,0 +1,79 @@
+{
+  "config": {
+    "input_jsonl": "data/all_generations_balanced.jsonl",
+    "train_generations": [
+      0,
+      1,
+      2
+    ],
+    "future_min_generation": 3,
+    "use_fractional_generation_split": false,
+    "train_frac": 0.7,
+    "val_frac": 0.1,
+    "calibration_frac": 0.15,
+    "family_disjoint_calibration": false,
+    "seed": 42,
+    "min_sequence_length": 10,
+    "dedup_key": "sequence",
+    "prefer_known_fitness": true,
+    "drop_missing_fitness_from_train": false,
+    "drop_known_fitness_from_future": false,
+    "max_per_family_train": 5000,
+    "max_per_family_calibration": 5000,
+    "max_per_family_future": 0
+  },
+  "train": {
+    "n_rows": 3376,
+    "n_with_fitness": 3376,
+    "n_families": 1,
+    "generations": [
+      0,
+      1,
+      2
+    ],
+    "generation_counts": {
+      "0": 2,
+      "1": 1685,
+      "2": 1689
+    },
+    "family_counts": {
+      "unknown": 3376
+    }
+  },
+  "calibration": {
+    "n_rows": 596,
+    "n_with_fitness": 596,
+    "n_families": 1,
+    "generations": [
+      1,
+      2
+    ],
+    "generation_counts": {
+      "1": 300,
+      "2": 296
+    },
+    "family_counts": {
+      "unknown": 596
+    }
+  },
+  "future": {
+    "n_rows": 7940,
+    "n_with_fitness": 7940,
+    "n_families": 1,
+    "generations": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "generation_counts": {
+      "3": 1985,
+      "4": 1985,
+      "5": 1985,
+      "6": 1985
+    },
+    "family_counts": {
+      "unknown": 7940
+    }
+  }
+}

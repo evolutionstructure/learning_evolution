@@ -1,0 +1,94 @@
+Starting fused-head no-mutation run
+Sat Apr 11 03:51:43 SAST 2026
+Loaded checkpoint with strict=False
+Checkpoint path: checkpoints/pretrain_no_mutation.pt
+Target module: GenomicModel
+Loaded parameter keys: 131 / 131
+Missing keys: [] 
+Unexpected keys: [] 
+Epoch 1
+Head Type: fused
+Train Loss: 1.0744
+{'n': 596.0, 'pearson': 0.6456016898155212, 'spearman': 0.6699202656745911, 'rmse': 0.780717670917511, 'mae': 0.3894157111644745, 'r2': 0.3894556164741516}
+Epoch 2
+Head Type: fused
+Train Loss: -0.4895
+{'n': 596.0, 'pearson': 0.6397232413291931, 'spearman': 0.7001245617866516, 'rmse': 0.9705011248588562, 'mae': 0.5494548678398132, 'r2': 0.056544721126556396}
+Epoch 3
+Head Type: fused
+Train Loss: -1.1359
+{'n': 596.0, 'pearson': 0.5980944037437439, 'spearman': 0.7043135762214661, 'rmse': 1.1280957460403442, 'mae': 0.7085703611373901, 'r2': -0.2747385501861572}
+Epoch 4
+Head Type: fused
+Train Loss: -1.7136
+{'n': 596.0, 'pearson': 0.8309171795845032, 'spearman': 0.7564610242843628, 'rmse': 0.563137412071228, 'mae': 0.2745264172554016, 'r2': 0.6823433041572571}
+Epoch 5
+Head Type: fused
+Train Loss: -1.8575
+{'n': 596.0, 'pearson': 0.7844926714897156, 'spearman': 0.7719934582710266, 'rmse': 0.699457049369812, 'mae': 0.3580996096134186, 'r2': 0.5099376440048218}
+Epoch 6
+Head Type: fused
+Train Loss: -2.4075
+{'n': 596.0, 'pearson': 0.7333280444145203, 'spearman': 0.758209228515625, 'rmse': 1.1230920553207397, 'mae': 0.5906190872192383, 'r2': -0.26345551013946533}
+Epoch 7
+Head Type: fused
+Train Loss: -2.0873
+{'n': 596.0, 'pearson': 0.7912182211875916, 'spearman': 0.7544100880622864, 'rmse': 0.6431044936180115, 'mae': 0.3183549642562866, 'r2': 0.5857215523719788}
+Epoch 8
+Head Type: fused
+Train Loss: -2.4767
+{'n': 596.0, 'pearson': 0.8062933087348938, 'spearman': 0.7916589975357056, 'rmse': 0.7540010213851929, 'mae': 0.3464028835296631, 'r2': 0.43052709102630615}
+Epoch 9
+Head Type: fused
+Train Loss: -2.5528
+{'n': 596.0, 'pearson': 0.8340076804161072, 'spearman': 0.7977738976478577, 'rmse': 0.6951693892478943, 'mae': 0.3272641599178314, 'r2': 0.5159274339675903}
+Epoch 10
+Head Type: fused
+Train Loss: -2.6852
+{'n': 596.0, 'pearson': 0.8428062796592712, 'spearman': 0.8096036314964294, 'rmse': 0.7546550035476685, 'mae': 0.3545164167881012, 'r2': 0.4295387864112854}
+Epoch 11
+Head Type: fused
+Train Loss: -2.9585
+{'n': 596.0, 'pearson': 0.8405853509902954, 'spearman': 0.8180607557296753, 'rmse': 0.5460991859436035, 'mae': 0.2564404010772705, 'r2': 0.7012745141983032}
+Epoch 12
+Head Type: fused
+Train Loss: -3.0368
+{'n': 596.0, 'pearson': 0.8343052864074707, 'spearman': 0.8123776316642761, 'rmse': 0.5853517651557922, 'mae': 0.27465730905532837, 'r2': 0.6567875146865845}
+Epoch 13
+Head Type: fused
+Train Loss: -3.1924
+{'n': 596.0, 'pearson': 0.8465854525566101, 'spearman': 0.8129116892814636, 'rmse': 0.6640067100524902, 'mae': 0.3039790093898773, 'r2': 0.5583541393280029}
+Epoch 14
+Head Type: fused
+Train Loss: -3.1450
+{'n': 596.0, 'pearson': 0.7905547022819519, 'spearman': 0.7713125944137573, 'rmse': 0.928597092628479, 'mae': 0.5014639496803284, 'r2': 0.13625824451446533}
+Epoch 15
+Head Type: fused
+Train Loss: -3.2007
+{'n': 596.0, 'pearson': 0.8741839528083801, 'spearman': 0.8457170724868774, 'rmse': 0.4949197471141815, 'mae': 0.2418319433927536, 'r2': 0.7546427845954895}
+Epoch 16
+Head Type: fused
+Train Loss: -3.1955
+{'n': 596.0, 'pearson': 0.8064242005348206, 'spearman': 0.8129607439041138, 'rmse': 0.8730778694152832, 'mae': 0.4465140402317047, 'r2': 0.23645395040512085}
+Epoch 17
+Head Type: fused
+Train Loss: -3.3948
+{'n': 596.0, 'pearson': 0.8469341993331909, 'spearman': 0.8354493975639343, 'rmse': 0.5742089748382568, 'mae': 0.2662911117076874, 'r2': 0.6697299480438232}
+Epoch 18
+Head Type: fused
+Train Loss: -3.4417
+{'n': 596.0, 'pearson': 0.8259992003440857, 'spearman': 0.8371583819389343, 'rmse': 0.5869432091712952, 'mae': 0.2766787111759186, 'r2': 0.6549186706542969}
+Epoch 19
+Head Type: fused
+Train Loss: -3.4566
+{'n': 596.0, 'pearson': 0.8596211075782776, 'spearman': 0.8499009013175964, 'rmse': 0.5918058753013611, 'mae': 0.25375184416770935, 'r2': 0.6491772532463074}
+Epoch 20
+Head Type: fused
+Train Loss: -3.4869
+{'n': 596.0, 'pearson': 0.8285841941833496, 'spearman': 0.8068280220031738, 'rmse': 0.727556049823761, 'mae': 0.34693220257759094, 'r2': 0.46977269649505615}
+Training complete.
+Training done
+[DONE] wrote predictions to results/fused/predictions/future_predictions.jsonl
+[DONE] wrote metrics to results/fused/metrics/future_metrics.json
+Evaluation done
+Sat Apr 11 04:08:05 SAST 2026

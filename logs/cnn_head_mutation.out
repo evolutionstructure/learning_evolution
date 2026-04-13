@@ -1,0 +1,94 @@
+Starting cnn_head no-mutation run
+Sat Apr 11 04:32:15 SAST 2026
+Loaded checkpoint with strict=False
+Checkpoint path: checkpoints/pretrain_no_mutation.pt
+Target module: GenomicModel
+Loaded parameter keys: 131 / 131
+Missing keys: [] 
+Unexpected keys: [] 
+Epoch 1
+Head Type: cnn
+Train Loss: 1.4962
+{'n': 596.0, 'pearson': 0.36837902665138245, 'spearman': 0.24976754188537598, 'rmse': 0.9402948021888733, 'mae': 0.5210742354393005, 'r2': 0.11435985565185547}
+Epoch 2
+Head Type: cnn
+Train Loss: 0.8316
+{'n': 596.0, 'pearson': 0.467912495136261, 'spearman': 0.2579704225063324, 'rmse': 0.9209891557693481, 'mae': 0.427295982837677, 'r2': 0.15035349130630493}
+Epoch 3
+Head Type: cnn
+Train Loss: 0.8064
+{'n': 596.0, 'pearson': 0.5643936395645142, 'spearman': 0.362104207277298, 'rmse': 0.8789299130439758, 'mae': 0.4090050756931305, 'r2': 0.22618389129638672}
+Epoch 4
+Head Type: cnn
+Train Loss: 0.3454
+{'n': 596.0, 'pearson': 0.6113097667694092, 'spearman': 0.43265753984451294, 'rmse': 0.8042781949043274, 'mae': 0.4188045561313629, 'r2': 0.35204946994781494}
+Epoch 5
+Head Type: cnn
+Train Loss: -0.2524
+{'n': 596.0, 'pearson': 0.6617212295532227, 'spearman': 0.5280885100364685, 'rmse': 0.848877489566803, 'mae': 0.36259692907333374, 'r2': 0.27819597721099854}
+Epoch 6
+Head Type: cnn
+Train Loss: 0.0336
+{'n': 596.0, 'pearson': 0.7056258916854858, 'spearman': 0.6048039793968201, 'rmse': 0.7637303471565247, 'mae': 0.34068119525909424, 'r2': 0.41573572158813477}
+Epoch 7
+Head Type: cnn
+Train Loss: -1.0612
+{'n': 596.0, 'pearson': 0.7255193591117859, 'spearman': 0.6393717527389526, 'rmse': 0.7073200941085815, 'mae': 0.31232962012290955, 'r2': 0.49885743856430054}
+Epoch 8
+Head Type: cnn
+Train Loss: -1.4906
+{'n': 596.0, 'pearson': 0.7446869015693665, 'spearman': 0.684149980545044, 'rmse': 0.6723076701164246, 'mae': 0.28602758049964905, 'r2': 0.5472427606582642}
+Epoch 9
+Head Type: cnn
+Train Loss: -1.1410
+{'n': 596.0, 'pearson': 0.7630972266197205, 'spearman': 0.7506809830665588, 'rmse': 0.7067572474479675, 'mae': 0.2801167368888855, 'r2': 0.49965471029281616}
+Epoch 10
+Head Type: cnn
+Train Loss: -1.6100
+{'n': 596.0, 'pearson': 0.7774789333343506, 'spearman': 0.7415286302566528, 'rmse': 0.6365662217140198, 'mae': 0.2702198624610901, 'r2': 0.5941024422645569}
+Epoch 11
+Head Type: cnn
+Train Loss: -1.7575
+{'n': 596.0, 'pearson': 0.7942612767219543, 'spearman': 0.739168107509613, 'rmse': 0.6184979677200317, 'mae': 0.29588067531585693, 'r2': 0.6168173551559448}
+Epoch 12
+Head Type: cnn
+Train Loss: -1.7653
+{'n': 596.0, 'pearson': 0.8299787640571594, 'spearman': 0.7651202082633972, 'rmse': 0.5614734292030334, 'mae': 0.2667655050754547, 'r2': 0.6842178106307983}
+Epoch 13
+Head Type: cnn
+Train Loss: -2.1661
+{'n': 596.0, 'pearson': 0.8022103905677795, 'spearman': 0.7567128539085388, 'rmse': 0.7237839698791504, 'mae': 0.3642785847187042, 'r2': 0.4752563238143921}
+Epoch 14
+Head Type: cnn
+Train Loss: -2.3423
+{'n': 596.0, 'pearson': 0.7990018129348755, 'spearman': 0.7310932278633118, 'rmse': 0.9320842027664185, 'mae': 0.48565104603767395, 'r2': 0.1297590136528015}
+Epoch 15
+Head Type: cnn
+Train Loss: -2.1784
+{'n': 596.0, 'pearson': 0.8374494314193726, 'spearman': 0.784701406955719, 'rmse': 0.5475195646286011, 'mae': 0.24113602936267853, 'r2': 0.6997185349464417}
+Epoch 16
+Head Type: cnn
+Train Loss: -2.2616
+{'n': 596.0, 'pearson': 0.8236571550369263, 'spearman': 0.7649000883102417, 'rmse': 0.684448778629303, 'mae': 0.36477476358413696, 'r2': 0.5307425856590271}
+Epoch 17
+Head Type: cnn
+Train Loss: -2.4770
+{'n': 596.0, 'pearson': 0.8443121910095215, 'spearman': 0.8050751090049744, 'rmse': 0.5944740176200867, 'mae': 0.24233655631542206, 'r2': 0.64600670337677}
+Epoch 18
+Head Type: cnn
+Train Loss: -2.9042
+{'n': 596.0, 'pearson': 0.8182522654533386, 'spearman': 0.7613310813903809, 'rmse': 0.9709267020225525, 'mae': 0.49554669857025146, 'r2': 0.0557171106338501}
+Epoch 19
+Head Type: cnn
+Train Loss: -2.7642
+{'n': 596.0, 'pearson': 0.8256725072860718, 'spearman': 0.7809107899665833, 'rmse': 0.8427380323410034, 'mae': 0.44366270303726196, 'r2': 0.2885991334915161}
+Epoch 20
+Head Type: cnn
+Train Loss: -2.5620
+{'n': 596.0, 'pearson': 0.8526785969734192, 'spearman': 0.7993539571762085, 'rmse': 0.5555318593978882, 'mae': 0.2780493199825287, 'r2': 0.690865695476532}
+Training complete.
+Training done
+[DONE] wrote predictions to results/cnn_head/predictions/future_predictions.jsonl
+[DONE] wrote metrics to results/cnn_head/metrics/future_metrics.json
+Evaluation done
+Sat Apr 11 04:35:02 SAST 2026

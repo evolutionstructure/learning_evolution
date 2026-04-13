@@ -1,0 +1,145 @@
+Starting full-model downstream run
+Sat Apr 11 23:49:45 SAST 2026
+cnode0033
+              total        used        free      shared  buff/cache   available
+Mem:           125G        7.4G        101G         15G         16G        101G
+Swap:            0B          0B          0B
+Loaded checkpoint with strict=False
+Checkpoint path: checkpoints/pretrain_complete_mutation.pt
+Target module: GenomicModel
+Loaded parameter keys: 131 / 131
+Missing keys: [] 
+Unexpected keys: [] 
+Epoch 1
+Head Type: transformer
+Train Loss: 5.4238
+{'n': 596.0, 'pearson': 0.6510981321334839, 'spearman': 0.632969856262207, 'rmse': 0.1586306393146515, 'mae': 0.06927937269210815, 'r2': 0.3836140036582947}
+Epoch 2
+Head Type: transformer
+Train Loss: 0.7406
+{'n': 596.0, 'pearson': 0.8134145140647888, 'spearman': 0.6897971034049988, 'rmse': 0.14510244131088257, 'mae': 0.05727623403072357, 'r2': 0.48426324129104614}
+Epoch 3
+Head Type: transformer
+Train Loss: 1.4441
+{'n': 596.0, 'pearson': 0.7625888586044312, 'spearman': 0.7263482213020325, 'rmse': 0.13500580191612244, 'mae': 0.0678558275103569, 'r2': 0.5535390377044678}
+Epoch 4
+Head Type: transformer
+Train Loss: -0.0811
+{'n': 596.0, 'pearson': 0.7942078113555908, 'spearman': 0.7696958184242249, 'rmse': 0.1239929348230362, 'mae': 0.06095804274082184, 'r2': 0.6234067678451538}
+Epoch 5
+Head Type: transformer
+Train Loss: -0.9785
+{'n': 596.0, 'pearson': 0.8348565101623535, 'spearman': 0.7687518000602722, 'rmse': 0.12058229744434357, 'mae': 0.04916699603199959, 'r2': 0.6438395380973816}
+Epoch 6
+Head Type: transformer
+Train Loss: -0.3440
+{'n': 596.0, 'pearson': 0.7466914057731628, 'spearman': 0.8128865361213684, 'rmse': 0.16783124208450317, 'mae': 0.08746831864118576, 'r2': 0.3100394606590271}
+Epoch 7
+Head Type: transformer
+Train Loss: -2.0114
+{'n': 596.0, 'pearson': 0.8177621960639954, 'spearman': 0.7868232131004333, 'rmse': 0.11644205451011658, 'mae': 0.052408281713724136, 'r2': 0.6678774356842041}
+Epoch 8
+Head Type: transformer
+Train Loss: 1.8381
+{'n': 596.0, 'pearson': 0.7548686265945435, 'spearman': 0.7659894824028015, 'rmse': 0.13551528751850128, 'mae': 0.06732012331485748, 'r2': 0.5501629710197449}
+Epoch 9
+Head Type: transformer
+Train Loss: -1.0369
+{'n': 596.0, 'pearson': 0.841499924659729, 'spearman': 0.8260613083839417, 'rmse': 0.11158166825771332, 'mae': 0.046343158930540085, 'r2': 0.6950249671936035}
+Epoch 10
+Head Type: transformer
+Train Loss: 0.7251
+{'n': 596.0, 'pearson': 0.838689386844635, 'spearman': 0.8012887835502625, 'rmse': 0.12948490679264069, 'mae': 0.059868935495615005, 'r2': 0.589307427406311}
+Epoch 11
+Head Type: transformer
+Train Loss: -1.0622
+{'n': 596.0, 'pearson': 0.7816725969314575, 'spearman': 0.7870787382125854, 'rmse': 0.1396130919456482, 'mae': 0.07028859853744507, 'r2': 0.5225467085838318}
+Epoch 12
+Head Type: transformer
+Train Loss: -1.1583
+{'n': 596.0, 'pearson': 0.8310875296592712, 'spearman': 0.8237788677215576, 'rmse': 0.12342111021280289, 'mae': 0.06058239936828613, 'r2': 0.6268723011016846}
+Epoch 13
+Head Type: transformer
+Train Loss: -2.8361
+{'n': 596.0, 'pearson': 0.8324828147888184, 'spearman': 0.8352786898612976, 'rmse': 0.11301971226930618, 'mae': 0.0529162660241127, 'r2': 0.687113344669342}
+Epoch 14
+Head Type: transformer
+Train Loss: -2.2874
+{'n': 596.0, 'pearson': 0.8132725358009338, 'spearman': 0.8176769614219666, 'rmse': 0.11759983003139496, 'mae': 0.049797773361206055, 'r2': 0.6612401008605957}
+Epoch 15
+Head Type: transformer
+Train Loss: -1.8219
+{'n': 596.0, 'pearson': 0.8669381737709045, 'spearman': 0.8015066385269165, 'rmse': 0.10288045555353165, 'mae': 0.04743320494890213, 'r2': 0.7407346963882446}
+Epoch 16
+Head Type: transformer
+Train Loss: -1.8156
+{'n': 596.0, 'pearson': 0.8363658785820007, 'spearman': 0.8362422585487366, 'rmse': 0.11452443152666092, 'mae': 0.04758549481630325, 'r2': 0.6787264943122864}
+Epoch 17
+Head Type: transformer
+Train Loss: -1.0671
+{'n': 596.0, 'pearson': 0.8547987937927246, 'spearman': 0.8424886465072632, 'rmse': 0.10492972284555435, 'mae': 0.04517870396375656, 'r2': 0.7303032875061035}
+Epoch 18
+Head Type: transformer
+Train Loss: -2.6485
+{'n': 596.0, 'pearson': 0.8236460089683533, 'spearman': 0.8328428268432617, 'rmse': 0.11899979412555695, 'mae': 0.04819488897919655, 'r2': 0.65312659740448}
+Epoch 19
+Head Type: transformer
+Train Loss: -2.4086
+{'n': 596.0, 'pearson': 0.833530604839325, 'spearman': 0.839004635810852, 'rmse': 0.11209569871425629, 'mae': 0.05207398161292076, 'r2': 0.6922085881233215}
+Epoch 20
+Head Type: transformer
+Train Loss: -2.2641
+{'n': 596.0, 'pearson': 0.7990881204605103, 'spearman': 0.8385927677154541, 'rmse': 0.14872391521930695, 'mae': 0.07087165117263794, 'r2': 0.4581984281539917}
+Epoch 21
+Head Type: transformer
+Train Loss: -2.0579
+{'n': 596.0, 'pearson': 0.8164234757423401, 'spearman': 0.8257176876068115, 'rmse': 0.11695141345262527, 'mae': 0.049801576882600784, 'r2': 0.6649655103683472}
+Epoch 22
+Head Type: transformer
+Train Loss: -2.2896
+{'n': 596.0, 'pearson': 0.8649858236312866, 'spearman': 0.851730227470398, 'rmse': 0.10154879093170166, 'mae': 0.0424656979739666, 'r2': 0.7474030256271362}
+Epoch 23
+Head Type: transformer
+Train Loss: -2.2119
+{'n': 596.0, 'pearson': 0.8572664856910706, 'spearman': 0.8356439471244812, 'rmse': 0.10590096563100815, 'mae': 0.045364152640104294, 'r2': 0.7252874374389648}
+Epoch 24
+Head Type: transformer
+Train Loss: -1.9356
+{'n': 596.0, 'pearson': 0.8521251082420349, 'spearman': 0.8512269854545593, 'rmse': 0.11730226129293442, 'mae': 0.05288022384047508, 'r2': 0.6629523038864136}
+Epoch 25
+Head Type: transformer
+Train Loss: -3.1491
+{'n': 596.0, 'pearson': 0.8541364669799805, 'spearman': 0.8261300325393677, 'rmse': 0.12317254394292831, 'mae': 0.05080181732773781, 'r2': 0.6283737421035767}
+Epoch 26
+Head Type: transformer
+Train Loss: 0.6575
+{'n': 596.0, 'pearson': 0.8789246082305908, 'spearman': 0.8438244462013245, 'rmse': 0.10436739772558212, 'mae': 0.04636334255337715, 'r2': 0.7331861853599548}
+Epoch 27
+Head Type: transformer
+Train Loss: -3.3833
+{'n': 596.0, 'pearson': 0.852225661277771, 'spearman': 0.846491813659668, 'rmse': 0.11265245825052261, 'mae': 0.05044877156615257, 'r2': 0.6891434788703918}
+Epoch 28
+Head Type: transformer
+Train Loss: -3.6515
+{'n': 596.0, 'pearson': 0.8823216557502747, 'spearman': 0.8464432954788208, 'rmse': 0.12350840121507645, 'mae': 0.047870468348264694, 'r2': 0.6263443231582642}
+Epoch 29
+Head Type: transformer
+Train Loss: -3.0783
+{'n': 596.0, 'pearson': 0.8756357431411743, 'spearman': 0.8491320013999939, 'rmse': 0.10284550487995148, 'mae': 0.04565401002764702, 'r2': 0.7409108281135559}
+Epoch 30
+Head Type: transformer
+Train Loss: -3.3428
+{'n': 596.0, 'pearson': 0.8729739785194397, 'spearman': 0.8447908163070679, 'rmse': 0.10495220869779587, 'mae': 0.043526291847229004, 'r2': 0.7301876544952393}
+Training complete.
+Training done
+Sun Apr 12 00:37:48 SAST 2026
+              total        used        free      shared  buff/cache   available
+Mem:           125G        9.6G         96G         15G         19G         98G
+Swap:            0B          0B          0B
+[DONE] wrote predictions to results/full/predictions/future_predictions.jsonl
+[DONE] wrote metrics to results/full/metrics/future_metrics.json
+Evaluation done
+Sun Apr 12 00:38:40 SAST 2026
+              total        used        free      shared  buff/cache   available
+Mem:           125G        9.6G         96G         15G         19G         98G
+Swap:            0B          0B          0B

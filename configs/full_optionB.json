@@ -1,0 +1,80 @@
+[
+  {
+    "name": "foundation_general_rna",
+    "mode": "foundation",
+    "files": [
+      "data/non_coding_rna.fasta",
+      "data/rna_virus_partials.fasta",
+      "data/rna_virus_complete.fasta"
+    ],
+    "file_format": "fasta",
+    "batch_size": 8,
+    "context_length": 256,
+    "stride": 128,
+    "min_length": 32,
+    "num_steps": 20000,
+    "learning_rate": 3e-4,
+    "mask_prob": 0.15
+  },
+  {
+    "name": "ribozyme_focus",
+    "mode": "foundation",
+    "files": [
+      "data/ribozyme.fasta"
+    ],
+    "file_format": "fasta",
+    "batch_size": 8,
+    "context_length": 256,
+    "stride": 128,
+    "min_length": 32,
+    "num_steps": 10000,
+    "learning_rate": 2e-4,
+    "mask_prob": 0.15
+  },
+  {
+    "name": "motif_learning",
+    "mode": "motif",
+    "files": [
+      "data/pretraining_motif.jsonl"
+    ],
+    "file_format": "jsonl",
+    "batch_size": 8,
+    "context_length": 256,
+    "stride": 128,
+    "min_length": 32,
+    "num_steps": 10000,
+    "learning_rate": 1e-4,
+    "expand_motif_by": 2,
+    "motif_label_dropout_prob": 0.1
+  },
+  {
+    "name": "structure_learning",
+    "mode": "structure",
+    "files": [
+      "data/pretraining_structure.jsonl"
+    ],
+    "file_format": "jsonl",
+    "batch_size": 4,
+    "context_length": 256,
+    "stride": 128,
+    "min_length": 32,
+    "num_steps": 10000,
+    "learning_rate": 1e-4,
+    "structure_label_dropout_prob": 0.2,
+    "attention_bias_strength": 1.0
+  },
+  {
+    "name": "evolution_learning",
+    "mode": "evolution",
+    "files": [
+      "data/pretraining_evolution_fixed.jsonl"
+    ],
+    "file_format": "jsonl",
+    "batch_size": 4,
+    "context_length": 256,
+    "stride": 128,
+    "min_length": 32,
+    "num_steps": 10000,
+    "learning_rate": 1e-4
+  }
+]

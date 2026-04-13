@@ -1,0 +1,73 @@
+Starting scratch downstream training
+Fri Apr 10 21:10:59 SAST 2026
+ Running WITHOUT pretrained encoder (scratch baseline)
+Epoch 1
+Train Loss: 1.5864
+{'n': 596.0, 'pearson': 0.16956648230552673, 'spearman': 0.2727278172969818, 'rmse': 1.010316014289856, 'mae': 0.5070925354957581, 'r2': -0.022453784942626953}
+Epoch 2
+Train Loss: 1.6984
+{'n': 596.0, 'pearson': 0.19768790900707245, 'spearman': 0.3147031366825104, 'rmse': 1.0016658306121826, 'mae': 0.5497282147407532, 'r2': -0.005020737648010254}
+Epoch 3
+Train Loss: 1.7701
+{'n': 596.0, 'pearson': 0.3273879587650299, 'spearman': 0.3765372633934021, 'rmse': 1.0127835273742676, 'mae': 0.43142780661582947, 'r2': -0.027454257011413574}
+Epoch 4
+Train Loss: 1.9254
+{'n': 596.0, 'pearson': 0.34265875816345215, 'spearman': 0.4104505181312561, 'rmse': 1.0015513896942139, 'mae': 0.47434571385383606, 'r2': -0.004791140556335449}
+Epoch 5
+Train Loss: 1.4727
+{'n': 596.0, 'pearson': 0.5737785696983337, 'spearman': 0.510185182094574, 'rmse': 0.8611630797386169, 'mae': 0.3897660970687866, 'r2': 0.25715184211730957}
+Epoch 6
+Train Loss: 2.0155
+{'n': 596.0, 'pearson': 0.5676921606063843, 'spearman': 0.5444444417953491, 'rmse': 0.8233314752578735, 'mae': 0.4676724076271057, 'r2': 0.3209860920906067}
+Epoch 7
+Train Loss: -0.2835
+{'n': 596.0, 'pearson': 0.7006434798240662, 'spearman': 0.6032639145851135, 'rmse': 0.736819326877594, 'mae': 0.31994563341140747, 'r2': 0.45618492364883423}
+Epoch 8
+Train Loss: -0.5342
+{'n': 596.0, 'pearson': 0.6875222325325012, 'spearman': 0.6269258260726929, 'rmse': 0.7281683087348938, 'mae': 0.35887232422828674, 'r2': 0.4688798189163208}
+Epoch 9
+Train Loss: 0.2311
+{'n': 596.0, 'pearson': 0.7468267679214478, 'spearman': 0.6501341462135315, 'rmse': 0.6912208795547485, 'mae': 0.29974186420440674, 'r2': 0.5214107632637024}
+Epoch 10
+Train Loss: -0.7498
+{'n': 596.0, 'pearson': 0.7043626308441162, 'spearman': 0.6566025614738464, 'rmse': 0.8539572954177856, 'mae': 0.3130233883857727, 'r2': 0.26953136920928955}
+Epoch 11
+Train Loss: -1.0809
+{'n': 596.0, 'pearson': 0.743709146976471, 'spearman': 0.6643912196159363, 'rmse': 0.6718755960464478, 'mae': 0.3083404004573822, 'r2': 0.547824501991272}
+Epoch 12
+Train Loss: -1.1823
+{'n': 596.0, 'pearson': 0.7662211656570435, 'spearman': 0.6712341904640198, 'rmse': 0.6462631225585938, 'mae': 0.3043174743652344, 'r2': 0.5816420912742615}
+Epoch 13
+Train Loss: -1.4506
+{'n': 596.0, 'pearson': 0.7797549366950989, 'spearman': 0.6984349489212036, 'rmse': 0.6630915999412537, 'mae': 0.2670939266681671, 'r2': 0.5595706105232239}
+Epoch 14
+Train Loss: -1.9500
+{'n': 596.0, 'pearson': 0.7359622120857239, 'spearman': 0.7080994248390198, 'rmse': 0.7511085271835327, 'mae': 0.28080105781555176, 'r2': 0.4348878860473633}
+Epoch 15
+Train Loss: -1.9128
+{'n': 596.0, 'pearson': 0.8059635162353516, 'spearman': 0.7048835158348083, 'rmse': 0.6145017743110657, 'mae': 0.2508723735809326, 'r2': 0.6217529773712158}
+Epoch 16
+Train Loss: 0.8451
+{'n': 596.0, 'pearson': 0.7696962952613831, 'spearman': 0.7136012315750122, 'rmse': 0.6904178857803345, 'mae': 0.3322071135044098, 'r2': 0.5225220322608948}
+Epoch 17
+Train Loss: -2.2101
+{'n': 596.0, 'pearson': 0.7933847308158875, 'spearman': 0.7386017441749573, 'rmse': 0.6112897396087646, 'mae': 0.2788802683353424, 'r2': 0.6256968975067139}
+Epoch 18
+Train Loss: -2.2399
+{'n': 596.0, 'pearson': 0.7707117199897766, 'spearman': 0.7248921394348145, 'rmse': 0.6445233225822449, 'mae': 0.30642053484916687, 'r2': 0.5838915705680847}
+Epoch 19
+Train Loss: -2.0340
+{'n': 596.0, 'pearson': 0.7951473593711853, 'spearman': 0.7314894199371338, 'rmse': 0.6228108406066895, 'mae': 0.2947154641151428, 'r2': 0.6114548444747925}
+Epoch 20
+Train Loss: -1.9204
+{'n': 596.0, 'pearson': 0.7784639000892639, 'spearman': 0.7281575798988342, 'rmse': 0.7412745952606201, 'mae': 0.3621060848236084, 'r2': 0.44958847761154175}
+Training complete.
+Training finished
+Traceback (most recent call last):
+  File "/home/isibanda/Pretrained_Model/evaluate_blinded_fitness.py", line 17, in <module>
+    from predict_future_generations import (
+  File "/home/isibanda/Pretrained_Model/predict_future_generations.py", line 22, in <module>
+    from fitness_dataset import (
+ImportError: cannot import name 'EvolutionFeatureConfig' from 'fitness_dataset' (/home/isibanda/Pretrained_Model/fitness_dataset.py)
+Evaluation finished
+Fri Apr 10 21:26:21 SAST 2026
